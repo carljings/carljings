@@ -23,7 +23,7 @@
 <a href="https://carljings.top/quiz/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/project-quarantine-quiz-dark.svg"><img alt="Quarantine Inspector Quiz: module practice and mock exams for the cattle and sheep quarantine inspector exam" src="assets/ui/project-quarantine-quiz-light.svg" width="49%"></picture></a>
 </p>
 
-<sub>Also: <a href="https://github.com/carljings/zg">zg</a>, a badminton court-slot grabber · <a href="https://carljings.top/lz/">a clean-governance study site</a> · source code for <a href="https://github.com/carljings/ai-tutorial">the AI course</a> and <a href="https://github.com/carljings/cattle-sheep-quarantine-quiz">the quiz</a></sub>
+<sub>Also: <a href="https://github.com/carljings/zjg-badminton-court-grabber">zjg-badminton-court-grabber</a>, a badminton court-slot grabber · <a href="https://carljings.top/lz/">a clean-governance study site</a> · source code for <a href="https://github.com/carljings/ai-tutorial">the AI course</a> and <a href="https://github.com/carljings/cattle-sheep-quarantine-quiz">the quiz</a></sub>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/section-stack-dark.svg"><img alt="Tech stack" src="assets/ui/section-stack-light.svg"></picture>
 
