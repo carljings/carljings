@@ -1,21 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="174" viewBox="0 0 410 174" role="img" aria-label="BAD球友: WeChat mini-program · live. Runs amateur badminton meetups: sign-ups, auto pairings, live scoring, skill ratings.">
+<svg xmlns="http://www.w3.org/2000/svg" width="205" height="85" viewBox="0 0 205 85" role="img" aria-label="BAD球友 (Spring · MySQL, Live): WeChat mini-program for badminton sign-ups, pairings &amp; skill ratings.">
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
-<defs><clipPath id="c"><rect x=".5" y=".5" width="399" height="163" rx="16"/></clipPath></defs>
-<rect x=".5" y=".5" width="399" height="163" rx="16" fill="#FFFFFF"/>
-<g clip-path="url(#c)"><circle cx="382" cy="14" r="46" fill="none" stroke="#E1F4EA" stroke-width="12"/></g>
-<rect x=".5" y=".5" width="399" height="163" rx="16" fill="none" stroke="#E1ECF2"/>
-<path d="M366 30l8-8M367.5 22H374v6.5" fill="none" stroke="#7794A5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="22" y="22" width="42" height="42" rx="12" fill="#E1F4EA"/>
-<g transform="translate(31 31) scale(1)" fill="none" stroke="#2E9A68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="18.5" r="2.8"/><path d="M9.8 16.6 6 4.5M12 15.7V3.5M14.2 16.6 18 4.5M7.3 9h9.4"/><path d="M6 4.5Q12 2.4 18 4.5"/></g>
-<text x="78" y="41" font-size="18" font-weight="700" fill="#243D50">BAD球友</text>
-<text x="78" y="60" font-size="12.5" fill="#7794A5">WeChat mini-program · live</text>
-<text x="22" y="92" font-size="14" fill="#547082">Runs amateur badminton meetups: sign-ups,</text>
-<text x="22" y="111" font-size="14" fill="#547082">auto pairings, live scoring, skill ratings.</text>
-<rect x="22.0" y="124" width="77.5" height="19" rx="9.5" fill="#F2F7FA"/>
-<text x="60.7" y="137.5" font-size="11" text-anchor="middle" fill="#547082">Spring Boot</text>
-<rect x="105.5" y="124" width="59.7" height="19" rx="9.5" fill="#F2F7FA"/>
-<text x="135.3" y="137.5" font-size="11" text-anchor="middle" fill="#547082">WeChat</text>
-<rect x="171.2" y="124" width="56.7" height="19" rx="9.5" fill="#F2F7FA"/>
-<text x="199.5" y="137.5" font-size="11" text-anchor="middle" fill="#547082">MySQL</text>
+<defs>
+  <clipPath id="c-bad-buddies-light"><rect x=".5" y=".5" width="196" height="81" rx="9"/></clipPath>
+  <linearGradient id="top-bad-buddies-light" x1="0" y1="0" x2="1" y2="0">    <stop stop-color="#248C5C" stop-opacity=".9"/>    <stop offset=".6" stop-color="#248C5C" stop-opacity=".18"/>    <stop offset="1" stop-color="#248C5C" stop-opacity="0"/>  </linearGradient>
+</defs>
+<g clip-path="url(#c-bad-buddies-light)">
+  <rect x=".5" y=".5" width="196" height="81" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="197" height="2" fill="url(#top-bad-buddies-light)"/>
+</g>
+<rect x=".5" y=".5" width="196" height="81" rx="9" fill="none" stroke="#DCE8F0"/>
+<rect x="11" y="10" width="21" height="21" rx="6" fill="#DFF4E9"/>
+<g transform="translate(15.25 14.25) scale(0.5208)" fill="none" stroke="#248C5C" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="18.5" r="2.8"/><path d="M9.8 16.6 6 4.5M12 15.7V3.5M14.2 16.6 18 4.5M7.3 9h9.4"/><path d="M6 4.5Q12 2.4 18 4.5"/></g>
+<text x="38" y="24.5" font-size="11.6" font-weight="700" fill="#1E3547">BAD球友</text>
+<path d="M180.5 18.5l4.4-4.4M181.6 14.1H184.9v3.3" fill="none" stroke="#728E9F" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<text x="11" y="42.5" font-size="9.7" fill="#4E6A7D">WeChat mini-program for badminton</text>
+<text x="11" y="54.7" font-size="9.7" fill="#4E6A7D">sign-ups, pairings &amp; skill ratings.</text>
+<path d="M11 61.5H186" stroke="#EBF2F6" stroke-width=".85"/>
+<circle cx="14.2" cy="71.2" r="2.6" fill="#248C5C"/>
+<text x="20.5" y="74.2" font-size="8.6" fill="#728E9F">Spring · MySQL</text>
+<circle cx="161.8" cy="71.2" r="2.0" fill="#238A5A"/>
+<text x="186" y="74.2" font-size="8.3" font-weight="600" text-anchor="end" fill="#238A5A">Live</text>
 </g>
 </svg>

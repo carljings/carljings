@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="822" height="40" viewBox="0 0 822 40" role="img" aria-label="GitHub activity">
+<svg xmlns="http://www.w3.org/2000/svg" width="812" height="22" viewBox="0 0 812 22" role="img" aria-label="GitHub activity">
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
-<rect x="0" y="22" width="26" height="3" rx="1.5" fill="#E7B844"/>
-<text x="38" y="28" font-size="15" font-weight="700" textLength="172.3" lengthAdjust="spacing" fill="#243D50">GITHUB ACTIVITY</text>
-<path d="M226 23.5H822" stroke="#E1ECF2"/>
+<rect x="0" y="12" width="14" height="2.2" rx="1.1" fill="#E7B844"/>
+<text x="21" y="16.3" font-size="9.8" font-weight="700" textLength="113.0" lengthAdjust="spacing" fill="#1E3547">GITHUB ACTIVITY</text>
+<path d="M144.0 13.1H745.5" stroke="#DCE8F0"/>
+<text x="812" y="16" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.0" letter-spacing="0.85" text-anchor="end" fill="#728E9F">LIVE STATS</text>
 </g>
 </svg>
