@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="63" height="29" viewBox="0 0 63 29" role="img" aria-label="Nav">
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<g transform="translate(0 5)">
+  <rect x=".5" y=".5" width="57" height="23" rx="11.5" fill="#0D1117" stroke="#2B3540"/>
+  <g transform="translate(10 6.5) scale(0.4583)" fill="none" stroke="#A9CEE0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></g>
+  <text x="26.5" y="15.8" font-size="10.8" font-weight="600" fill="#A9CEE0">Nav</text>
+</g>
+</g>
+</svg>

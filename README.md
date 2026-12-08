@@ -5,7 +5,7 @@
 
 <p>
 Developer in Suzhou, China — working on <strong>government big data</strong> and building with <strong>AI agents &amp; LLMs</strong>.<br>
-<a href="https://carljings.top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-site-dark.svg"><img alt="Website: carljings.top" src="assets/ui/link-site-light.svg" height="29"></picture></a><a href="https://carljings.top/blog/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-blog-dark.svg"><img alt="Blog" src="assets/ui/link-blog-light.svg" height="29"></picture></a><a href="mailto:carljings@qq.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-email-dark.svg"><img alt="Email: carljings@qq.com" src="assets/ui/link-email-light.svg" height="29"></picture></a><a href="https://blog.csdn.net/carljings"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-csdn-dark.svg"><img alt="CSDN" src="assets/ui/link-csdn-light.svg" height="29"></picture></a>
+<a href="https://carljings.top/blog/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-blog-dark.svg"><img alt="Blog" src="assets/ui/link-blog-light.svg" height="29"></picture></a><a href="https://carljings.top/nav/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-nav-dark.svg"><img alt="Nav: carljings.top/nav/" src="assets/ui/link-nav-light.svg" height="29"></picture></a>
 </p>
 
 <picture>
